@@ -164,7 +164,7 @@ She goes off along her plank and comes back with a thin slab of dressed granite 
 
 "Left," she says. He slides it left.
 
-"My left," she says. He slides it back, and a hair past, and it sits.
+"Your other left," she says. He slides it back, and a hair past, and it sits.
 
 They bed it, her end and his. The props stay until the bed can take the weight.
 
